@@ -22,6 +22,6 @@ This application was designed to allow for full-text searches of **JSON** file(s
 
 ### Reviewers
 * [Faical Tchirou](https://github.com/ftchirou)
-* [Oreoluwa Agunbiade](https://github.com/fandela-oagunbiade)
+* [Oreoluwa Agunbiade](https://github.com/andela-oagunbiade)
 * [Enogwe Victor](https://github.com/andela-venogwe) 
 
